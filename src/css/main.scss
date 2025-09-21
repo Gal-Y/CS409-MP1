@@ -467,11 +467,6 @@ img {
   background: rgba($white, 0.32);
 }
 
-// Video Section ----------------------------------------------
-.container--narrow {
-  max-width: 780px;
-}
-
 .video {
   border-radius: 16px;
   overflow: hidden;
@@ -530,10 +525,6 @@ img {
 
 .section--video {
   padding: 0;
-}
-
-.section--video .container {
-  padding: 64px 24px 24px;
 }
 
 .video--full {
@@ -744,10 +735,6 @@ body.modal-open {
     grid-template-columns: repeat(2, minmax(220px, 1fr));
   }
 
-  .section--video .container {
-    padding: 48px 24px 18px;
-  }
-
   .video--full {
     height: 70vh;
   }
@@ -784,10 +771,6 @@ body.modal-open {
 
   .favorites-grid {
     grid-template-columns: 1fr;
-  }
-
-  .section--video .container {
-    padding: 40px 18px 16px;
   }
 
   .video--full {
