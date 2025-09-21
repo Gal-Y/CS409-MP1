@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galen Yuan | Portfolio</title>
+</head>
+<body>
+    <nav class="nav" id="site-nav">
+        <div class="container nav__content">
+            <a class="nav__brand" href="#hero">Galen Yuan</a>
+            <button class="nav__toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links">
+                <span class="nav__toggle-line"></span>
+                <span class="nav__toggle-line"></span>
+                <span class="nav__toggle-line"></span>
+                <span class="sr-only">Toggle navigation</span>
+            </button>
+            <ul class="nav__links" id="nav-links">
+                <li><a href="#hero" data-section="hero">Home</a></li>
+                <li><a href="#about" data-section="about">About</a></li>
+                <li><a href="#projects" data-section="projects">Portfolio</a></li>
+                <li><a href="#principles" data-section="principles">Insights</a></li>
+                <li><a href="#contact" data-section="contact">Contact</a></li>
+                <span class="nav__indicator" id="nav-indicator" aria-hidden="true"></span>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero" id="hero" data-section-target="hero">
+        <div class="container hero__content">
+            <p class="hero__intro">Australian exchange student • UIUC Computer Science</p>
+            <h1 class="hero__title">I’m excited about software engineering, solutions architecture, AI, and the cloud.</h1>
+            <div class="hero__buttons">
+                <a class="btn btn--solid" href="#projects">See projects</a>
+                <button class="btn btn--outline" data-modal-open="about-modal">View philosophy</button>
+            </div>
+            <div class="hero__scroll">
+                <span class="hero__scroll-shape"></span>
+                <span class="hero__scroll-label">Scroll</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section section--light" id="about" data-section-target="about">
+            <div class="container">
+                <header class="section__header">
+                    <h2>Work Experience</h2>
+                    <p>Roles that shaped how I solve problems across business, technology, and engineering teams.</p>
+                </header>
+                <div class="cards cards--three">
+                    <article class="card">
+                        <h3 class="card__company">KPMG</h3>
+                        <p class="card__role">Audit &amp; Assurance Intern</p>
+                        <p>Supported engagement leads by testing controls, reconciling statements, and presenting dashboards that highlighted risk trends for stakeholders.</p>
+                    </article>
+                    <article class="card">
+                        <h3 class="card__company">Gartner</h3>
+                        <p class="card__role">Technology Advisory Sales Intern</p>
+                        <p>Matched clients with research and advisory roadmaps, translating technical requirements into actionable next steps for procurement teams.</p>
+                    </article>
+                    <article class="card">
+                        <h3 class="card__company">IBM</h3>
+                        <p class="card__role">Software Engineer</p>
+                        <p>Built internal tooling with cloud-native services, collaborated on API design reviews, and automated deployment tasks to speed up delivery.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--dark" id="projects" data-section-target="projects">
+            <div class="container">
+                <header class="section__header">
+                    <h2>My Projects</h2>
+                </header>
+                <div class="carousel" data-carousel>
+                    <button class="carousel__control" data-carousel-prev aria-label="Previous slide">
+                        <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                    </button>
+                    <div class="carousel__viewport">
+                        <div class="carousel__track" id="carousel-track">
+                            <article class="carousel__slide" data-slide>
+                                <img src="c092b6575bdfb7ff2db8.png">
+                                <div class="carousel__text">
+                                    <h3>Carnation Joy Website</h3>
+                                    <p>Created a simple static website for connecting carers with individuals requiring aged or disability care.</p>
+                                    <a class="btn btn--solid carousel__btn" href="https://carnationjoycare.com.au/" target="_blank" rel="noopener noreferrer">Check it out</a>
+                                </div>
+                            </article>
+                            <article class="carousel__slide" data-slide>
+                                <img src="c37a3ad1df5f4e9851c1.png" alt="Banking app mockup">
+                                <div class="carousel__text">
+                                    <h3>Personal Portfolio</h3>
+                                    <p>My personal portfolio to help land internship</p>
+                                    <a class="btn btn--solid carousel__btn" href="https://www.galen-yuan.com/" target="_blank" rel="noopener noreferrer">CHeck it out</a>
+                                </div>
+                            </article>
+                            <article class="carousel__slide" data-slide>
+                                <img src="d7ef1118e9d65623dd40.png" alt="Collaboration workspace">
+                                <div class="carousel__text">
+                                    <h3>Sushi Invoice</h3>
+                                    <p>An AI powered Invoice system that helps create, validate and send invoices</p>
+                                    <a class="btn btn--solid carousel__btn" href="http://sushi-invoice-application.ap-southeast-2.elasticbeanstalk.com/" target="_blank" rel="noopener noreferrer">CHeck it out</a>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                    <button class="carousel__control" data-carousel-next aria-label="Next slide">
+                        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--image" id="principles" data-section-target="principles">
+            <div class="container section--image__content">
+                <h2>Dream Role: Solutions Architect at OpenAI</h2>
+                <p>I’m focused on sharpening the skills and experiences that will help me design intelligent, scalable systems with OpenAI.</p>
+                <button class="btn btn--solid" data-modal-open="values-modal">See my plan</button>
+            </div>
+        </section>
+
+        <section class="section section--light" id="favorites" data-section-target="favorites">
+            <div class="container">
+                <header class="section__header">
+                    <h2>My Favourite Companies</h2>
+                    <p>Organisations where I’d love to help ship thoughtful AI and cloud solutions.</p>
+                </header>
+                <div class="favorites-grid">
+                    <button class="fav-card" type="button" data-modal-open="fav-openai">
+                        <span class="fav-card__title">OpenAI</span>
+                        <span class="fav-card__subtitle">AI research &amp; deployment</span>
+                    </button>
+                    <button class="fav-card" type="button" data-modal-open="fav-anthropic">
+                        <span class="fav-card__title">Anthropic (Claude)</span>
+                        <span class="fav-card__subtitle">Responsible language models</span>
+                    </button>
+                    <button class="fav-card" type="button" data-modal-open="fav-nvidia">
+                        <span class="fav-card__title">NVIDIA</span>
+                        <span class="fav-card__subtitle">Accelerated compute</span>
+                    </button>
+                    <button class="fav-card" type="button" data-modal-open="fav-amazon">
+                        <span class="fav-card__title">Amazon Web Services</span>
+                        <span class="fav-card__subtitle">Cloud architectures</span>
+                    </button>
+                    <button class="fav-card" type="button" data-modal-open="fav-amd">
+                        <span class="fav-card__title">AMD</span>
+                        <span class="fav-card__subtitle">High-performance hardware</span>
+                    </button>
+                    <button class="fav-card" type="button" data-modal-open="fav-atlassian">
+                        <span class="fav-card__title">Atlassian</span>
+                        <span class="fav-card__subtitle">Team collaboration tools</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--video" id="process" data-section-target="process">
+            <div class="video video--full video--overlay">
+                <video class="video__player" autoplay muted loop playsinline>
+                    <source src="429b6595e0beb9fa4155.mp4" type="video/mp4" />
+                  </video>
+                <div class="video__overlay">
+                    <div class="video__content">
+                        <p class="video__eyebrow">Australian Coastline</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--light" id="contact" data-section-target="contact">
+            <div class="container">
+                <header class="section__header section__header--center">
+                    <h2>Contact</h2>
+                    <p>Drop a note if you would like to collaborate or share feedback.</p>
+                </header>
+                <form class="contact" aria-label="Contact form">
+                    <label class="contact__field" for="name">
+                        <span>Name</span>
+                        <input id="name" name="name" type="text" placeholder="Your name" />
+                    </label>
+                    <label class="contact__field" for="email">
+                        <span>Email</span>
+                        <input id="email" name="email" type="email" placeholder="you@example.com" />
+                    </label>
+                    <label class="contact__field" for="subject">
+                        <span>Subject</span>
+                        <input id="subject" name="subject" type="text" placeholder="Project topic" />
+                    </label>
+                    <label class="contact__field contact__field--wide" for="message">
+                        <span>Message</span>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell me about your idea"></textarea>
+                    </label>
+                    <button class="btn btn--solid contact__submit" type="submit">Send message</button>
+                </form>
+                <div class="contact__extras">
+                    <div>
+                        <h3><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Based in</h3>
+                        <p>Sydney, Australia · open to remote work</p>
+                    </div>
+                    <div>
+                        <h3><i class="fa-solid fa-share-nodes" aria-hidden="true"></i> Socials</h3>
+                        <ul class="social">
+                            <li><a href="https://www.linkedin.com/in/galen-yuan/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a></li>
+                            <li><a href="https://github.com/Gal-Y" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> Galen Yuan. Built with HTML, SCSS, Javascript.</p>
+        </div>
+    </footer>
+
+    <div class="modal" id="about-modal" role="dialog" aria-modal="true" aria-labelledby="about-modal-title" aria-hidden="true">
+        <div class="modal__backdrop" data-modal-close></div>
+        <div class="modal__body">
+            <button class="modal__close" data-modal-close aria-label="Close modal">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+            <h2 id="about-modal-title">Why I care about design systems</h2>
+            <p>They help teams move faster without losing consistency. I like building simple component libraries that document usage and accessibility notes.</p>
+            <ul>
+                <li>Start with tokens for color, spacing, and type.</li>
+                <li>Pair designers and engineers when naming patterns.</li>
+                <li>Record examples and edge cases in the docs.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="modal" id="values-modal" role="dialog" aria-modal="true" aria-labelledby="values-modal-title" aria-hidden="true">
+        <div class="modal__backdrop" data-modal-close></div>
+        <div class="modal__body">
+            <button class="modal__close" data-modal-close aria-label="Close modal">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+            <h2 id="values-modal-title">Steps toward OpenAI</h2>
+            <ol>
+                <li>Deepen cloud and distributed systems expertise through industry projects and certifications.</li>
+                <li>Build AI-driven prototypes that highlight responsible, scalable solution design.</li>
+                <li>Contribute to technical communities and publish learnings to grow my network and impact.</li>
+            </ol>
+        </div>
+    </div>
+
+    <div class="modal" id="fav-openai" role="dialog" aria-modal="true" aria-labelledby="fav-openai-title" aria-hidden="true">
+        <div class="modal__backdrop" data-modal-close></div>
+        <div class="modal__body">
+            <button class="modal__close" data-modal-close aria-label="Close modal">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+            <h2 id="fav-openai-title">OpenAI</h2>
+            <p>I admire OpenAI’s focus on responsible AI deployment. Joining the solutions architecture team would let me bridge customer needs with cutting-edge models.</p>
+            <ul>
+                <li>Prototype integrations that highlight safe AI workflows.</li>
+                <li>Guide enterprises through adoption of GPT and API tooling.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="modal" id="fav-anthropic" role="dialog" aria-modal="true" aria-labelledby="fav-anthropic-title" aria-hidden="true">
+        <div class="modal__backdrop" data-modal-close></div>
+        <div class="modal__body">
+            <button class="modal__close" data-modal-close aria-label="Close modal">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+            <h2 id="fav-anthropic-title">Anthropic (Claude)</h2>
+            <p>Claude’s constitutional AI approach inspires me to build systems that balance capability and safety.</p>
+            <ul>
+                <li>Create evaluation harnesses to stress-test assistant behaviour.</li>
+                <li>Work with customers on secure deployment patterns.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="modal" id="fav-nvidia" role="dialog" aria-modal="true" aria-labelledby="fav-nvidia-title" aria-hidden="true">
+        <div class="modal__backdrop" data-modal-close></div>
+        <div class="modal__body">
+            <button class="modal__close" data-modal-close aria-label="Close modal">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+            <h2 id="fav-nvidia-title">NVIDIA</h2>
+            <p>Accelerators power the future of AI. I’d love to architect solutions that combine GPU infrastructure with software stacks.</p>
+            <ul>
+                <li>Design reference deployments for inference workloads.</li>
+                <li>Support partners in optimising pipelines on CUDA and Triton.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="modal" id="fav-amazon" role="dialog" aria-modal="true" aria-labelledby="fav-amazon-title" aria-hidden="true">
+        <div class="modal__backdrop" data-modal-close></div>
+        <div class="modal__body">
+            <button class="modal__close" data-modal-close aria-label="Close modal">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+            <h2 id="fav-amazon-title">Amazon Web Services</h2>
+            <p>AWS combines cloud scale with AI services. I’m excited by roles that translate architecture best practices into customer success.</p>
+            <ul>
+                <li>Lead design sessions for multi-account enterprise setups.</li>
+                <li>Automate infrastructure as code with security in mind.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="modal" id="fav-amd" role="dialog" aria-modal="true" aria-labelledby="fav-amd-title" aria-hidden="true">
+        <div class="modal__backdrop" data-modal-close></div>
+        <div class="modal__body">
+            <button class="modal__close" data-modal-close aria-label="Close modal">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+            <h2 id="fav-amd-title">AMD</h2>
+            <p>With GPU and CPU innovation, AMD opens doors to balanced, cost-effective compute solutions.</p>
+            <ul>
+                <li>Evaluate ROCm workloads for AI training efficiency.</li>
+                <li>Collaborate with partners to tune performance per watt.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="modal" id="fav-atlassian" role="dialog" aria-modal="true" aria-labelledby="fav-atlassian-title" aria-hidden="true">
+        <div class="modal__backdrop" data-modal-close></div>
+        <div class="modal__body">
+            <button class="modal__close" data-modal-close aria-label="Close modal">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+            <h2 id="fav-atlassian-title">Atlassian</h2>
+            <p>Atlassian products are essential for global teams. I’d love to craft integrations that streamline work for engineers.</p>
+            <ul>
+                <li>Prototype AI assistants within Jira and Confluence.</li>
+                <li>Champion developer experience across cloud and on-prem.</li>
+            </ul>
+        </div>
+    </div>
+<script defer src="bundle.js"></script></body>
+</html>
